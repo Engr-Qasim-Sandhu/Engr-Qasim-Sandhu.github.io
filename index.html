@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Qasim Hussain portfolio</title>
+<meta name="claude:search" content="A personal engineering portfolio website for an E&I and PLC-SCADA engineer. Visitors browse delivered projects, tender engineering work and software tools, filter them by type, and read experience and credentials; the owner can switch on a hidden edit mode to change any text and download the updated page. Navy and steel-blue look with an illustrated storage terminal and SCADA overlay in the header, like a professional CV site.">
+<meta name="description" content="Portfolio of Engr. Muhammad Qasim Hussain, E&I and PLC-SCADA engineer: commissioning, instrumentation, EPC tender engineering and engineering software tools.">
+<meta property="og:title" content="Engr. Muhammad Qasim Hussain · E&I and PLC-SCADA Engineer">
+<meta property="og:description" content="Projects in PLC-SCADA commissioning, instrumentation, EPC tender engineering and engineering tools across the GCC, Africa and Central Asia.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#1F3864;--steel:#2E5C8A;--acc:#ff5a36;--bg:light-dark(#ffffff,#0c1526);--ink:light-dark(#101a2c,#e8eef7);--mute:light-dark(#4a5568,#a9b6c9);--zone:light-dark(#eef3f9,#13213a);--line:light-dark(#d6dfeb,#22334f);--hi:light-dark(#2E5C8A,#8fb0d8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Carlito,Calibri,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:64ch;margin:.6em 0 0}
+button,select{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     ALL PAGE CONTENT LIVES IN THIS BLOCK.
+     Easiest way to edit: open the page in a browser, add #edit to
+     the address (or press Ctrl+Shift+E), click any text, then
+     "Download updated page". You can also edit this JSON directly
+     in Notepad / VS Code — keep the quotes and commas intact.
+     ============================================================ -->
+<script id="content" type="application/json">
+{
+ "name": "Engr. Muhammad Qasim Hussain",
+ "short": "M. Qasim Hussain",
+ "role": "E&I and PLC-SCADA Engineer · Project & Design Engineer, UAE",
+ "summary": "Electrical engineer with 8 years across industrial automation, instrumentation and EPC project delivery. I take control systems from bid and design through procurement to commissioning, for oil & gas, bulk storage terminals and water pumping stations.",
+ "tags": ["PLC & SCADA","Instrumentation","E&I design","BOQ & TBE","Commissioning","EPC tenders"],
+ "figs": [
+  {"n":"8 yrs","t":"engineering since BSc EE, 2018"},
+  {"n":"3 sectors","t":"oil & gas, bulk storage, water"},
+  {"n":"Bid to SAT","t":"full EPC lifecycle ownership"},
+  {"n":"4 regions","t":"GCC, Africa, Central Asia, Pakistan"}
+ ],
+ "projectsIntro": "Commissioned work, tender engineering and the tools I build to make engineering faster. Each card says plainly whether the work was delivered, bid or is still in development.",
+ "projectsNote": "Client names on bid-stage work are generalised to respect tender confidentiality.",
+ "projects": [
+  {"cat":"delivered","status":"Commissioned","done":true,"featured":true,"title":"Ardmore booster pump station","meta":"Somaliland · water pumping · 2024",
+   "points":["Joined at final installation and led commissioning of the station","Took over PLC programming and SCADA from a third-party integrator, learning the platform on the job","Found and fixed the integrator's PLC and SCADA faults before handover"],
+   "rl":"Outcome","r":"The company now delivers PLC and SCADA work in-house, independent of outside integrators."},
+  {"cat":"training","status":"Self-study · 2024","done":false,"featured":false,"title":"Siemens S7-1200 PLC training lab","meta":"TIA Portal V17 / V18 · Factory IO simulation · about 40 practice programs",
+   "points":["Bit logic in ladder and FBD: AND/OR/XOR/NAND/NOR, latching, set/reset and reset-dominant function blocks, P/N edge triggers","Timers (TON, TOF, TONR, TP) and counters (CTU, CTD, CTUD) applied to conveyor, automatic door and three-motor sequences","Liquid level control from on/off and on/off with deadband through P and PI to a PID loop","Factory IO plants: tank filling with move, compare and maths blocks, box sorting, and a sorting and counting station"],
+   "rl":"Result","r":"The hands-on foundation I used to take over and finish live PLC and SCADA work at Ardmore.",
+   "d":{"controllers":["Siemens S7-1200 (TIA Portal V17 and V18)","Factory IO virtual plant simulation"]}},
+  {"cat":"tender","status":"Tender · bid engineering","done":false,"featured":false,"title":"Bulk fuel storage terminal, EPC","meta":"East Africa · national oil company · FIDIC Silver Book 2017",
+   "points":["Authored the I&C design philosophy from the Employer's Requirements","Built formula-driven instrument index, BOQ and cable schedules for an 8-tank layout","Sized truck loading: 3-inch arms, about 20 bays, one API 610 pump per active bay","Ran a 4-vendor TBE for explosion-proof radar, Coriolis, pressure and temperature instruments"],
+   "rl":"Scope","r":"Instrumentation, control and in-terminal blending (ethanol, biodiesel, additives) with conductivity monitoring."},
+  {"cat":"tender","status":"Tender · bid engineering","done":false,"featured":false,"title":"Sewage pumping stations","meta":"Central Asia · municipal wastewater · 2026",
+   "points":["Priced E&M, E&I, control and automation, power generation and mechanical packages","Structured the bid for a best-price submission"],
+   "rl":"Scope","r":"Complete pumping-station electromechanical and automation package."},
+  {"cat":"software","status":"In development","done":false,"featured":false,"title":"EPC project configurator & BOQ app","meta":"Web app · tank terminals",
+   "points":["Configures a tank terminal (starting with edible oil storage) and generates the BOQ","Produces cable schedules and Excel exports automatically","Next: electrical load schedule, distribution board selection, standards register"],
+   "rl":"Why","r":"Turns days of manual take-off into a repeatable, checkable process."},
+  {"cat":"software","status":"Built","done":false,"featured":false,"title":"Formula-driven BOQ engineering workbooks","meta":"Excel · tank and motor projects",
+   "points":["Quantities driven by formulas from project inputs, never hard-coded","Multi-currency pricing for international bids","Input / formula colour convention for safe reuse"],
+   "rl":"Use","r":"Reused across tenders as the estimating backbone."},
+  {"cat":"design","status":"Design","done":false,"featured":false,"title":"Pipeline pig signaller","meta":"Hardware design · non-intrusive, dual-mode",
+   "points":["Full design architecture for a non-intrusive pig passage detector","Dual-mode detection concept with a complete design document set"],
+   "rl":"Deliverable","r":"Complete design architecture document."},
+  {"cat":"design","status":"Study","done":false,"featured":false,"title":"Petroleum terminal condition assessment","meta":"UAE free zone · gap analysis",
+   "points":["Condition assessment and gap analysis of an existing petroleum terminal","Converted findings into a formal report for upgrade planning"],
+   "rl":"Deliverable","r":"Gap analysis report for upgrade planning."},
+  {"cat":"design","status":"Design","done":false,"featured":false,"title":"Control room power distribution","meta":"UAE · DEWA standards",
+   "points":["Sub-distribution board design for a control room and watchman room","Full materials and labour BOQ"],
+   "rl":"Deliverable","r":"SDB design and costed BOQ."},
+  {"cat":"software","status":"Implemented","done":false,"featured":false,"title":"Engineering documentation system","meta":"Company-wide · governance",
+   "points":["Set up a centralised engineering document system with governance documents and standards","Living programme tracker and a technical I/O reference guide","Formal numbering conventions across every deliverable"],
+   "rl":"Outcome","r":"One controlled home for engineering documents."}
+ ],
+ "experience": [
+  {"years":"2024 – now","title":"Project & Design Engineer","org":"Sahil Al Khaleej General Trading LLC / Emitrol Industrial Solutions Est. · Sharjah, UAE","text":"Own the instrumentation, electrical and control scope across bidding, FEED, detail design, procurement and execution for GCC oil & gas, bulk storage and process automation clients. Commissioned the Ardmore booster pump station and brought PLC and SCADA work in-house."},
+  {"years":"2018 – 2023","title":"Electrical engineer, Pakistan","org":"SAASA Corporation · Falcon Elevators · Hi-Tech Power Generation Services","text":"Elevator installation projects, followed by power generation services work: the electrical foundation for my move into industrial automation and E&I."}
+ ],
+ "skills": [
+  {"group":"Control & automation","items":["PLC programming in ladder and FBD","Siemens TIA Portal V17 / V18 (S7-1200)","PID and level control loops","Factory IO simulation and testing","SCADA / HMI development","Commissioning, FAT and SAT","Interlocks and control philosophy","I/O lists and cause & effect"]},
+  {"group":"Instrumentation & electrical","items":["Hazardous-area instrumentation","Radar, Coriolis, pressure, temperature","Instrument index and cable schedules","Distribution board design","DEWA standards"]},
+  {"group":"EPC & commercial","items":["Bid engineering and pricing","BOQ and technical bid evaluation","FIDIC Silver Book contracts","Vendor and procurement management","FEED and detail design"]},
+  {"group":"Digital tools","items":["Formula-driven Excel models","Web-based engineering apps","Google Apps Script","Document control systems"]}
+ ],
+ "creds": [
+  {"title":"BSc Electrical Engineering","sub":"University of the Punjab, Lahore · 2018","status":""},
+  {"title":"Pakistan Engineering Council","sub":"Registered engineer","status":""},
+  {"title":"Society of Engineers UAE","sub":"Membership","status":"In progress"},
+  {"title":"IOSH Managing Safely","sub":"Health & safety certification","status":"In progress"},
+  {"title":"Google Project Management","sub":"Professional certificate course","status":"In progress"},
+  {"title":"Arabic language","sub":"Course","status":"In progress"}
+ ],
+ "contact": {
+  "heading":"Open to new roles",
+  "text":"Looking for E&I, control systems or project engineering roles in the UAE, Saudi Arabia (especially the Jeddah and Red Sea region) and Pakistan.",
+  "location":"United Arab Emirates",
+  "regions":"UAE · KSA · Pakistan",
+  "status":"Open to work",
+  "email":"",
+  "phone":"",
+  "linkedin":"",
+  "cv":""
+ },
+ "footer":"© 2026 Engr. Muhammad Qasim Hussain"
+}
+</script>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-size:19px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{text-decoration:none;opacity:.85;white-space:nowrap;padding:10px 0}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underline}
+@media(max-width:640px){nav b{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <b id="nm" data-k="short">M. Qasim Hussain</b>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--navy),#16294a);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(36px,5.2vw,54px)}
+.hero .role{font-size:clamp(19px,2vw,23px);color:#c9d8ec;margin:.5em 0 0}
+.hero p.sum{color:#dbe5f3;max-width:56ch;margin:1em 0 1.4em}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.tagrow li{border:1px solid #4f74a3;border-radius:999px;padding:4px 12px;font-size:15px;color:#e5edf8}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;margin:0 10px 10px 0;border:0;cursor:pointer}
+.btn.alt{background:transparent;border:1.5px solid #8fb0d8}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <h1 data-k="name">Engr. Muhammad Qasim Hussain</h1>
+      <p class="role" data-k="role"></p>
+      <p class="sum" data-k="summary"></p>
+      <div id="h-tags"></div>
+      <a class="btn" href="#projects">See projects</a><a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+    <svg viewBox="0 0 640 400" role="img" aria-label="Illustration of a storage terminal with tanks, a pump, a control panel and SCADA readouts">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E5C8A"/><stop offset="1" stop-color="#1F3864"/></linearGradient>
+        <linearGradient id="tk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef3f9"/><stop offset=".6" stop-color="#c9d6e6"/><stop offset="1" stop-color="#8ea4bf"/></linearGradient>
+        <linearGradient id="tk2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb4cd"/><stop offset="1" stop-color="#5d7699"/></linearGradient>
+      </defs>
+      <rect width="640" height="400" rx="14" fill="url(#sky)"/>
+      <g opacity=".55">
+        <rect x="40" y="170" width="90" height="120" fill="url(#tk2)"/><ellipse cx="85" cy="170" rx="45" ry="10" fill="#b6c7db"/>
+        <rect x="140" y="190" width="70" height="100" fill="url(#tk2)"/><ellipse cx="175" cy="190" rx="35" ry="8" fill="#b6c7db"/>
+      </g>
+      <path d="M0 300 H640 V386 a14 14 0 0 1 -14 14 H14 a14 14 0 0 1 -14 -14z" fill="#132541"/>
+      <ellipse cx="300" cy="306" rx="96" ry="12" fill="#0b182d"/>
+      <rect x="215" y="150" width="170" height="152" fill="url(#tk)"/>
+      <ellipse cx="300" cy="150" rx="85" ry="16" fill="#f4f7fb"/>
+      <path d="M215 200 H385 M215 250 H385" stroke="#9fb3cb" stroke-width="2"/>
+      <rect x="248" y="122" width="4" height="30" fill="#c9d6e6"/>
+      <ellipse cx="455" cy="306" rx="62" ry="9" fill="#0b182d"/>
+      <rect x="400" y="200" width="110" height="102" fill="url(#tk)"/>
+      <ellipse cx="455" cy="200" rx="55" ry="11" fill="#f4f7fb"/>
+      <path d="M385 285 H400 M300 302 V330 H560 V300" fill="none" stroke="#8ea4bf" stroke-width="8" stroke-linecap="round"/>
+      <rect x="520" y="318" width="44" height="26" rx="5" fill="#2E5C8A" stroke="#c9d6e6" stroke-width="2"/>
+      <circle cx="575" cy="331" r="13" fill="#5d7699" stroke="#c9d6e6" stroke-width="2"/>
+      <path d="M330 136 h14 v-10 h-14z" fill="#ff5a36"/>
+      <path d="M337 140 l-10 40 h20z" fill="#ff5a36" opacity=".25"/>
+      <rect x="54" y="232" width="74" height="72" rx="4" fill="#dfe7f1"/>
+      <rect x="62" y="242" width="58" height="26" rx="2" fill="#16294a"/>
+      <circle cx="72" cy="284" r="5" fill="#ff5a36"/><circle cx="90" cy="284" r="5" fill="#7fb2e5"/><circle cx="108" cy="284" r="5" fill="#7fb2e5"/>
+      <text x="91" y="259" fill="#7fb2e5" font-size="11" text-anchor="middle" font-family="Carlito,Calibri,sans-serif">PLC</text>
+      <g font-family="Carlito,Calibri,sans-serif">
+        <rect x="360" y="36" width="160" height="62" rx="8" fill="#0d1d36" stroke="#4f74a3"/>
+        <text x="374" y="58" fill="#a9c1df" font-size="13">TK-101 level</text>
+        <text x="374" y="86" fill="#fff" font-size="26" font-weight="700">78.4 %</text>
+        <path d="M330 130 L360 98" stroke="#4f74a3" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <rect x="470" y="128" width="140" height="54" rx="8" fill="#0d1d36" stroke="#4f74a3"/>
+        <text x="484" y="148" fill="#a9c1df" font-size="13">P-201 flow</text>
+        <text x="484" y="172" fill="#fff" font-size="21" font-weight="700">412 m³/h</text>
+        <path d="M560 318 L560 182" stroke="#4f74a3" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <rect x="40" y="36" width="150" height="54" rx="8" fill="#0d1d36" stroke="#4f74a3"/>
+        <circle cx="58" cy="63" r="6" fill="#ff5a36"/>
+        <text x="72" y="58" fill="#a9c1df" font-size="13">Interlock</text>
+        <text x="72" y="78" fill="#fff" font-size="17" font-weight="700">High-high level</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.figs{background:var(--zone);padding-block:28px}
+#figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+#figs b{display:block;font-size:clamp(30px,3.6vw,42px);color:var(--hi);line-height:1}
+#figs span{color:var(--mute);font-size:16px}
+@media(max-width:700px){#figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band figs" aria-label="At a glance">
+  <div class="wrap" id="figs"></div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.filters button{font-size:16px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--zone);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card.feat{grid-column:1/-1;background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+.card.feat .cm{color:#c9d8ec}
+.card h3{font-size:22px;margin-top:10px}
+.st{display:inline-block;font-size:14px;font-weight:700;padding:2px 10px;border-radius:4px;background:var(--bg);color:var(--steel)}
+.st.done{background:var(--acc);color:#fff}
+.cm{color:var(--mute);font-size:15px;margin-top:4px}
+.card ul{margin:0;padding-left:1.1em}
+.card li{margin:.25em 0}
+.out{border-top:1px solid var(--line);padding-top:10px;font-size:16px;margin-top:12px}
+.feat .out{border-color:#3d5f8f}
+.out b{color:var(--acc)}
+@media(max-width:760px){.card.feat{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+.dt{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.feat .dt{border-color:#3d5f8f}
+.dt summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--hi)}
+.feat .dt summary{color:#ffb4a2}
+.dt h4{margin:14px 0 4px;font-size:16px}
+.dt p{margin:0}
+.io{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.io div{background:var(--bg);border-radius:6px;padding:8px;text-align:center}
+.feat .io div{background:#16294a}
+.io b{display:block;font-size:22px}
+.io span{font-size:13px;color:var(--mute)}
+.feat .io span{color:#c9d8ec}
+.io .tot{background:var(--steel)!important;color:#fff}.io .tot span{color:#dbe5f3}
+@media(max-width:480px){.io{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead" data-k="projectsIntro"></p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects">
+      <button id="f-all" data-f="all" aria-pressed="true">All</button>
+      <button id="f-del" data-f="delivered" aria-pressed="false">Delivered</button>
+      <button id="f-ten" data-f="tender" aria-pressed="false">Tender engineering</button>
+      <button id="f-des" data-f="design" aria-pressed="false">Design &amp; studies</button>
+      <button id="f-sw" data-f="software" aria-pressed="false">Software &amp; tools</button>
+      <button id="f-tr" data-f="training" aria-pressed="false">Training</button>
+    </div>
+    <div class="grid" id="list"></div>
+    <p class="note" data-k="projectsNote"></p>
+  </div>
+</section>
+
+<style>
+#experience{background:var(--zone)}
+#exp{margin-top:26px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.row .yr{font-weight:700;color:var(--hi);font-size:18px}
+.row h3{font-size:21px}
+.row .org{color:var(--mute);margin:.15em 0 .4em}
+.row p{margin:0;max-width:70ch}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div id="exp"></div>
+  </div>
+</section>
+
+<style>
+#skl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:26px}
+#skl h3{font-size:20px;padding-bottom:8px;border-bottom:2px solid var(--steel);margin-bottom:10px}
+#skl ul{list-style:none;margin:0;padding:0}
+#skl li{padding:5px 0;border-bottom:1px solid var(--line)}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div id="skl"></div>
+  </div>
+</section>
+
+<style>
+#credentials{background:var(--navy);color:#fff}
+#cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:26px}
+#cr .c{border:1px solid #3d5f8f;border-radius:10px;padding:18px}
+#cr b{display:block;font-size:19px}
+#cr span{color:#c9d8ec;font-size:15px;display:block}
+#cr em{font-style:normal;color:var(--acc);font-weight:700;font-size:14px;display:block;margin-top:6px}
+</style>
+<section class="band" id="credentials">
+  <div class="wrap">
+    <h2>Education &amp; credentials</h2>
+    <div id="cr"></div>
+  </div>
+</section>
+
+<style>
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.ct{background:var(--zone);border-radius:10px;padding:24px}
+.ct p{margin:.35em 0;overflow-wrap:anywhere}
+.ct b{color:var(--hi);margin-right:6px}
+@media(max-width:760px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#111f38;color:#a9b6c9;font-size:15px;text-align:center;padding:22px 16px}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 data-k="contact.heading"></h2>
+      <p class="lead" data-k="contact.text"></p>
+    </div>
+    <div class="ct" id="cbox"></div>
+  </div>
+</section>
+<footer data-k="footer"></footer>
+
+<style>
+/* ---------- edit mode (only visible to you) ---------- */
+#tb{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#111f38;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px max(3vw,12px);box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+#tb[hidden]{display:none}
+#tb span{font-size:15px;margin-right:auto}
+#tb button{min-height:44px;padding:0 14px;border-radius:6px;border:1px solid #4f74a3;background:#1F3864;color:#fff;cursor:pointer}
+#tb button.pri{background:var(--acc);border-color:var(--acc);font-weight:700}
+#msg{flex-basis:100%;font-size:14px;color:#ffd2c6;margin:0}
+#msg:empty{display:none}
+body.editing{padding-bottom:140px}
+.editing [contenteditable]{outline:1.5px dashed #7fb2e5;outline-offset:3px;border-radius:3px;cursor:text}
+.editing [contenteditable]:focus{outline:2px solid var(--acc)}
+.editing [data-k]:empty::before{content:attr(data-hint);opacity:.55;font-style:italic}
+.ed{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;padding-top:10px;border-top:1px dashed var(--line);color:var(--ink)}
+.ed select,.ed button,.add{min-height:40px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;cursor:pointer}
+.ed label{display:flex;gap:4px;align-items:center}
+.ed .del{border-color:var(--acc);color:var(--acc)}
+.add{margin-top:16px;font-weight:700;border-style:dashed}
+#credentials .ed,#credentials .add{color:#fff}
+#credentials .ed button,#credentials .add{background:transparent;color:#fff}
+</style>
+<div id="tb" hidden>
+  <span>Edit mode — click any dashed text to change it. In lists, press Enter for a new line. Your edits are kept as a draft in this browser.</span>
+  <button class="pri" id="b-dl">Download updated page</button>
+  <button id="b-cp">Copy HTML</button>
+  <button id="b-rs">Discard draft</button>
+  <button id="b-ex">Preview</button>
+  <p id="msg" role="status" aria-live="polite"></p>
+</div>
+
+<script>
+{
+const KEY='mqh-portfolio-draft-v1';
+const CATS=[['delivered','Delivered'],['tender','Tender engineering'],['design','Design & studies'],['software','Software & tools'],['training','Training']];
+const TPL={
+  projects:()=>({cat:'delivered',status:'Completed',done:false,featured:false,title:'New project',meta:'Location · sector · year',points:['Your role and key responsibility'],rl:'Outcome',r:'What the project achieved',d:{role:'',process:'',control:'',controllers:[],io:{ai:'',ao:'',di:'',do:''},pumps:'',instruments:[],network:''}}),
+  experience:()=>({years:'Year – year',title:'Job title',org:'Company · City, Country',text:'What you were responsible for and achieved.'}),
+  skills:()=>({group:'New skill group',items:['Skill']}),
+  creds:()=>({title:'Certificate or degree',sub:'Issuer · year',status:''})
+};
+const BASE=JSON.parse(document.getElementById('content').textContent);
+let S=JSON.parse(JSON.stringify(BASE)), editing=false, filter='all';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=k=>k.split('.').reduce((o,p)=>o==null?o:o[p],S);
+const set=(k,v)=>{const p=k.split('.');const last=p.pop();const o=p.reduce((o,x)=>(o[x]??={}),S);o[last]=v};
+const num=v=>{const n=parseFloat(String(v??'').replace(/[^\d.]/g,''));return isFinite(n)?n:0};
+function details(p,i){
+  const d=p.d||{}, k=x=>`projects.${i}.d.${x}`, io=d.io||{};
+  const ioKeys=[['ai','Analogue in'],['ao','Analogue out'],['di','Digital in'],['do','Digital out']];
+  const hasIO=ioKeys.some(([x])=>String(io[x]??'').trim());
+  const txt=(lab,x,hint)=>editing||String(d[x]??'').trim()?`<h4>${lab}</h4>${T(k(x),'p','',hint)}`:'';
+  const lst=(lab,x)=>editing||(d[x]||[]).length?`<h4>${lab}</h4>${L(k(x))}`:'';
+  const ioBlock=editing||hasIO?`<h4>I/O count</h4><div class="io">${ioKeys.map(([x,l])=>`<div>${T(k('io.'+x),'b','','0')}<span>${l}</span></div>`).join('')}<div class="tot"><b>${ioKeys.reduce((s,[x])=>s+num(io[x]),0)}</b><span>Total I/O</span></div></div>`:'';
+  const body=txt('My role','role','What you personally did on this project')+txt('Process','process','Brief description of the process, e.g. raw water transferred from … to … via …')+txt('Control philosophy','control','How the plant is controlled: modes, sequences, interlocks, alarms')+lst('PLC, controllers & SCADA','controllers')+ioBlock+txt('Pumps & drives','pumps','e.g. 4 × centrifugal pumps (3 duty + 1 standby), VFD driven, … kW')+lst('Instruments','instruments')+txt('Communication & networks','network','e.g. Modbus TCP, Profibus, fibre ring to control room');
+  if(!body) return '';
+  return `<details class="dt"${editing?' open':''}><summary>Full project details</summary>${body}</details>`;
+}
+const T=(k,tag='span',cls='',hint='')=>`<${tag} data-k="${k}"${cls?` class="${cls}"`:''}${hint?` data-hint="${esc(hint)}"`:''}>${esc(get(k))}</${tag}>`;
+const L=(k,cls='')=>{const a=get(k)||[];return `<ul data-list="${k}"${cls?` class="${cls}"`:''}>${(a.length||!editing?a:['']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`};
+const ctl=(arr,i,extra='')=>editing?`<div class="ed">${extra}<button data-act="up" data-arr="${arr}" data-i="${i}">Move up</button><button class="del" data-act="del" data-arr="${arr}" data-i="${i}">Delete</button></div>`:'';
+const add=(arr,label)=>editing?`<button class="add" data-act="add" data-arr="${arr}">${label}</button>`:'';
+
+function card(p,i){
+  const feat=!editing&&p.featured&&(filter==='all'||filter==='delivered');
+  const extra=`<label>Type <select id="cat-${i}" data-cat="${i}">${CATS.map(([v,t])=>`<option value="${v}"${p.cat===v?' selected':''}>${esc(t)}</option>`).join('')}</select></label>
+    <label><input type="checkbox" id="done-${i}" data-done="${i}"${p.done?' checked':''}> Highlight status</label>
+    <label><input type="checkbox" id="feat-${i}" data-feat="${i}"${p.featured?' checked':''}> Featured</label>`;
+  return `<article class="card${feat?' feat':''}">
+    <div><span class="st${p.done?' done':''}" data-k="projects.${i}.status">${esc(p.status)}</span>${T(`projects.${i}.title`,'h3')}${T(`projects.${i}.meta`,'div','cm')}</div>
+    <div>${L(`projects.${i}.points`)}<div class="out">${T(`projects.${i}.rl`,'b')}<b>:</b> ${T(`projects.${i}.r`)}</div></div>
+    ${details(p,i)}${ctl('projects',i,extra)}</article>`;
+}
+
+function contactBox(){
+  const c=S.contact, rows=[['Based in','location',''],['Target regions','regions',''],['Status','status','']];
+  let h=rows.map(([l,k])=>`<p><b>${l}</b>${T('contact.'+k)}</p>`).join('');
+  const opt=[['Email','email','your.name@email.com'],['Phone','phone','+971 …'],['LinkedIn','linkedin','https://www.linkedin.com/in/your-profile'],['CV file','cv','cv.pdf (upload beside index.html)']];
+  if(editing) return h+opt.map(([l,k,hint])=>`<p><b>${l}</b>${T('contact.'+k,'span','',hint)}</p>`).join('');
+  if(c.email) h+=`<p><b>Email</b><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>`;
+  if(c.phone) h+=`<p><b>Phone</b><a href="tel:${esc(c.phone.replace(/[^+\d]/g,''))}">${esc(c.phone)}</a></p>`;
+  if(/^https:\/\//.test(c.linkedin)) h+=`<p><b>LinkedIn</b><a href="${esc(c.linkedin)}" rel="noopener">${esc(c.linkedin.replace(/^https:\/\/(www\.)?/,''))}</a></p>`;
+  if(c.cv) h+=`<p style="margin-top:14px"><a class="btn" href="${esc(c.cv)}">Download CV</a></p>`;
+  return h;
+}
+
+function render(){
+  document.body.classList.toggle('editing',editing);
+  document.querySelectorAll('[data-k]').forEach(el=>{if(!el.closest('#list,#exp,#skl,#cr,#cbox,#figs,#h-tags'))el.textContent=get(el.dataset.k)??''});
+  $('nm').textContent=S.short;
+  $('h-tags').innerHTML=L('tags','tagrow');
+  $('figs').innerHTML=S.figs.map((f,i)=>`<div>${T(`figs.${i}.n`,'b')}${T(`figs.${i}.t`)}</div>`).join('');
+  $('filters').hidden=editing;
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+  $('list').innerHTML=S.projects.map((p,i)=>[p,i]).filter(([p])=>editing||filter==='all'||p.cat===filter).map(([p,i])=>card(p,i)).join('')+add('projects','Add project');
+  $('exp').innerHTML=S.experience.map((e,i)=>`<div class="row">${T(`experience.${i}.years`,'div','yr')}<div>${T(`experience.${i}.title`,'h3')}${T(`experience.${i}.org`,'div','org')}${T(`experience.${i}.text`,'p')}${ctl('experience',i)}</div></div>`).join('')+add('experience','Add job');
+  $('skl').innerHTML=S.skills.map((s,i)=>`<div>${T(`skills.${i}.group`,'h3')}${L(`skills.${i}.items`)}${ctl('skills',i)}</div>`).join('')+add('skills','Add skill group');
+  $('cr').innerHTML=S.creds.map((c,i)=>`<div class="c">${T(`creds.${i}.title`,'b')}${T(`creds.${i}.sub`)}${editing||c.status?T(`creds.${i}.status`,'em','','Status, e.g. In progress (leave empty if completed)'):''}${ctl('creds',i)}</div>`).join('')+add('creds','Add credential');
+  $('cbox').innerHTML=contactBox();
+  document.title=S.name.replace(/^Engr\.\s*/,'')+' portfolio';
+  document.querySelectorAll('[data-k],[data-list]').forEach(el=>editing?el.setAttribute('contenteditable','true'):el.removeAttribute('contenteditable'));
+}
+
+function collect(){
+  if(!editing) return;
+  document.querySelectorAll('[data-k]').forEach(el=>set(el.dataset.k,el.textContent.replace(/\s+/g,' ').trim()));
+  document.querySelectorAll('[data-list]').forEach(el=>set(el.dataset.list,[...el.querySelectorAll('li')].map(li=>li.textContent.replace(/\s+/g,' ').trim()).filter(Boolean)));
+  document.querySelectorAll('[data-cat]').forEach(el=>S.projects[el.dataset.cat].cat=el.value);
+  document.querySelectorAll('[data-done]').forEach(el=>S.projects[el.dataset.done].done=el.checked);
+  document.querySelectorAll('[data-feat]').forEach(el=>S.projects[el.dataset.feat].featured=el.checked);
+}
+const msg=t=>{$('msg').textContent=t};
+function saveDraft(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+function exportHTML(){
+  collect();
+  editing=false;filter='all';render();
+  const c=document.documentElement.cloneNode(true);
+  editing=true;render();
+  c.querySelector('#tb').hidden=true;
+  c.querySelector('#msg').textContent='';
+  c.querySelector('body').removeAttribute('class');
+  c.querySelector('#content').textContent='\n'+JSON.stringify(S,null,1).replace(/</g,'\\u003c')+'\n';
+  return '<!DOCTYPE html>\n'+c.outerHTML;
+}
+
+function enterEdit(){
+  if(editing) return;
+  try{const d=localStorage.getItem(KEY);if(d){S=JSON.parse(d);msg('Restored your unsaved draft from this browser.')}}catch(e){}
+  editing=true;filter='all';render();$('tb').hidden=false;
+}
+function exitEdit(){
+  collect();saveDraft();editing=false;render();$('tb').hidden=true;
+  if(location.hash==='#edit') location.hash='';
+}
+
+document.addEventListener('click',e=>{
+  const f=e.target.closest('#filters button');
+  if(f){filter=f.dataset.f;render();return}
+  const b=e.target.closest('[data-act]');
+  if(!b||!editing) return;
+  collect();
+  const a=S[b.dataset.arr], i=+b.dataset.i;
+  if(b.dataset.act==='add'){a.push(TPL[b.dataset.arr]())}
+  else if(b.dataset.act==='up'&&i>0){[a[i-1],a[i]]=[a[i],a[i-1]]}
+  else if(b.dataset.act==='del'){
+    if(!b.dataset.armed){b.dataset.armed='1';b.textContent='Click again to delete';setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent='Delete'}},3000);return}
+    a.splice(i,1);
+  }
+  render();saveDraft();
+});
+document.addEventListener('input',()=>{if(editing){collect();saveDraft()}});
+document.addEventListener('change',e=>{if(editing&&e.target.matches('[data-cat],[data-done],[data-feat]')){collect();saveDraft();render()}});
+document.addEventListener('paste',e=>{
+  if(!e.target.closest||!e.target.closest('[contenteditable]')) return;
+  e.preventDefault();
+  document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'));
+});
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey)&&e.shiftKey&&e.key.toLowerCase()==='e'){e.preventDefault();editing?exitEdit():enterEdit()}
+  if(editing&&e.key==='Enter'&&e.target.closest('[data-k]')){e.preventDefault()}
+});
+
+$('b-dl').addEventListener('click',()=>{
+  const html=exportHTML();saveDraft();
+  try{
+    const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+    const a=document.createElement('a');a.href=url;a.download='index.html';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),4000);
+    msg('Saved as index.html in your Downloads folder. Upload it to your hosting to publish. If nothing downloaded (for example inside Claude), use Copy HTML.');
+  }catch(err){msg('Download blocked here. Use Copy HTML and paste into a new index.html file.')}
+});
+$('b-cp').addEventListener('click',()=>{
+  const html=exportHTML();
+  navigator.clipboard.writeText(html).then(()=>msg('Full page HTML copied. Paste it into Notepad and save as index.html.'),()=>msg('Copy was blocked by the browser. Open the page from your own computer and use Download instead.'));
+});
+$('b-rs').addEventListener('click',e=>{
+  const b=e.currentTarget;
+  if(!b.dataset.armed){b.dataset.armed='1';b.textContent='Click again to discard';setTimeout(()=>{delete b.dataset.armed;b.textContent='Discard draft'},3000);return}
+  delete b.dataset.armed;b.textContent='Discard draft';
+  try{localStorage.removeItem(KEY)}catch(err){}
+  S=JSON.parse(JSON.stringify(BASE));render();msg('Draft discarded. Back to the published version.');
+});
+$('b-ex').addEventListener('click',exitEdit);
+addEventListener('hashchange',()=>{if(location.hash==='#edit')enterEdit()});
+
+render();
+if(location.hash==='#edit') enterEdit();
+
+addEventListener('claude:export',e=>e.detail.setRows('#list',S.projects.map(p=>({Project:p.title,Status:p.status,Context:p.meta,Highlights:p.points.join('; '),[p.rl||'Result']:p.r}))));
+}
+</script>
+</body>
+</html>
